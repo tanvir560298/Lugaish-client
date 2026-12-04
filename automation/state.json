@@ -1,7 +1,7 @@
 {
   "subject": "arabic",
   "current_day": 10,
-  "last_run_timestamp": "2026-12-04T04:57:25.468723",
+  "last_run_timestamp": "2026-12-04T16:41:20.637341",
   "day_initialized_at": "2026-11-30T17:38:08.140653",
   "today_questions": {
     "1": {
@@ -44,10 +44,8 @@
   "pending_answers": {
     "1": {
       "post_id": "mock_post_id_123456789",
-      "posted_at": "2026-12-04T04:57:25.468717",
-      "revealed": true,
-      "comment_id": "mock_comment_id_987654321",
-      "answered_at": "2026-12-04T06:29:05.793841"
+      "posted_at": "2026-12-04T16:41:20.637336",
+      "revealed": false
     },
     "3": {
       "post_id": "mock_post_id_123456789",
