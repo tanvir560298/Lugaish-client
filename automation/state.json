@@ -45,7 +45,9 @@
     "1": {
       "post_id": "mock_post_id_123456789",
       "posted_at": "2026-12-04T04:57:25.468717",
-      "revealed": false
+      "revealed": true,
+      "comment_id": "mock_comment_id_987654321",
+      "answered_at": "2026-12-04T06:29:05.793841"
     },
     "3": {
       "post_id": "mock_post_id_123456789",
