@@ -1,7 +1,7 @@
 {
   "subject": "arabic",
   "current_day": 13,
-  "last_run_timestamp": "2026-12-16T22:01:15.187745",
+  "last_run_timestamp": "2026-12-17T12:00:04.969025",
   "day_initialized_at": "2026-12-07T17:44:27.416052",
   "today_questions": {
     "1": {
@@ -53,6 +53,11 @@
       "revealed": true,
       "comment_id": "mock_comment_id_987654321",
       "answered_at": "2026-12-17T10:45:17.115381"
+    },
+    "3": {
+      "post_id": "mock_post_id_123456789",
+      "posted_at": "2026-12-17T12:00:04.969020",
+      "revealed": false
     }
   }
 }
