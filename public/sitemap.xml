@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lugaish.vercel.app</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://lugaish.vercel.app/learn</loc><changefreq>weekly</changefreq></url>
+  <url><loc>https://lugaish.vercel.app/learn/ielts</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://lugaish.vercel.app/learn/web-development/html</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://lugaish.vercel.app/upcoming/c-programming</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://lugaish.vercel.app/upcoming/arabic-learning</loc><changefreq>weekly</changefreq></url>

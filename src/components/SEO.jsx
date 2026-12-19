@@ -23,7 +23,7 @@ const ROUTE_SEO = {
   },
   '/learn': {
     title: 'Courses | Lugaish',
-    description: 'Explore free C Programming and Web Development courses with sequential class progression and hands-on practice.',
+    description: 'Explore IELTS practice in all four skills, plus free programming and web development courses with hands-on practice.',
   },
   '/learn/c-programming': {
     title: 'C Programming Course | Lugaish',
@@ -127,6 +127,13 @@ function setStructuredData(data) {
 }
 
 function getSeoForPath(pathname) {
+  if (pathname === '/learn/ielts' || pathname.startsWith('/learn/ielts/')) {
+    return {
+      title: 'IELTS Studio · 60 Classes, Four Skills | Lugaish',
+      description: 'An eight-week IELTS Academic practice course: 15 classes each in Speaking, Listening, Reading and Writing, with original exercises, audio, timed tasks and saved progress.',
+      keywords: 'IELTS Academic, IELTS practice course, speaking, listening, reading, writing, Lugaish',
+    };
+  }
   if (pathname.startsWith('/upcoming/')) {
     const course = upcomingCourses.find(item => pathname === `/upcoming/${item.id}`);
     if (course) return { title: `${course.title} — Coming Soon | Lugaish`, description: course.description };

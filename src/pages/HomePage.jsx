@@ -20,6 +20,7 @@ import { WebCourseArtwork, WebDevelopmentCourse } from '../components/WebDevelop
 import { CProgrammingCourse } from '../components/CProgrammingCourse.jsx';
 import { JavaProgrammingCourse } from '../components/JavaProgrammingCourse.jsx';
 import { IeltsWritingCourse } from '../components/IeltsWritingCourse.jsx';
+import { IeltsMasteryCourse } from '../ielts/IeltsMasteryCourse.jsx';
 import { CampusPreview } from '../components/CampusPreview.jsx';
 import { useAppContext } from '../state/AppContext.jsx';
 import '../learn/learn.css';
@@ -28,11 +29,15 @@ import './home.css';
 const FAQS = [
   {
     q: 'Are Lugaish foundation courses completely free?',
-    a: 'Yes, 100% free. All our core foundation courses—including IELTS Writing Foundation, C Programming, Java, and Web Development—are accessible without subscription gates, credit card requirements, or hidden trial expirations.'
+    a: 'Yes. IELTS Studio, IELTS Writing Foundation, C Programming, Java, and Web Development are accessible without a subscription or credit card.'
   },
   {
     q: 'Do I need prior coding knowledge or advanced English skills?',
-    a: 'Not at all. Every learning track starts from absolute zero. Concepts are explained clearly with contextual Bangla translations, relatable analogies, and step-by-step guidance.'
+    a: 'Programming tracks start with the fundamentals. IELTS Studio uses English IELTS practice tasks; if you need help building sentences first, begin with Writing Foundation, which includes Bangla explanations and step-by-step grammar practice.'
+  },
+  {
+    q: 'What is included in IELTS Studio?',
+    a: 'IELTS Studio offers 60 original classes: 15 each in Speaking, Listening, Reading and Writing, with an eight-week plan. Practise with audio, reading questions and explanations, speaking recording, and timed writing with model responses. Progress and drafts save in your browser. Short practice accuracy is not an official IELTS band score.'
   },
   {
     q: 'How does the IELTS Writing Foundation course work?',
@@ -85,7 +90,7 @@ export function HomePage() {
           </div>
 
           <div className="home-subjects-strip" aria-label="Available course tracks">
-            <Link to="/learn/ielts-writing" className="home-subject-badge">IELTS Writing</Link>
+            <Link to="/learn/ielts" className="home-subject-badge">IELTS · All Four Skills</Link>
             <Link to="/learn/c-programming" className="home-subject-badge">C Programming</Link>
             <Link to="/learn/java-programming" className="home-subject-badge">Java</Link>
             <Link to="/learn/web-development/html" className="home-subject-badge">Web Development</Link>
@@ -113,7 +118,7 @@ export function HomePage() {
       {/* 2. CHAPTER STRIP */}
       <div className="home-chapter-strip">
         <span>STRUCTURED LEARNING · NO PAYWALLS · BITE-SIZED PROGRESS</span>
-        <p>Four foundational tracks. Clear step-by-step guidance.</p>
+        <p>IELTS and practical skills. Clear step-by-step guidance.</p>
         <a href="#learning-paths" aria-label="Explore the ongoing courses"><ArrowDown size={18} /></a>
       </div>
 
@@ -162,10 +167,11 @@ export function HomePage() {
           <span className="mini-bot-icon" style={{ fontSize: '20px' }}>🤖</span>
           <div>
             <strong>Tanu: Which course would you like to explore?</strong>
-            <p>IELTS Writing, Java, C, or Web Development — click any course button below to jump right in 👇</p>
+            <p>Explore IELTS practice, Writing Foundation, Java, C, or Web Development.</p>
           </div>
         </div>
         <div data-tour="course-cards" style={{ display: 'flex', flexDirection: 'column', gap: '24px', marginTop: '16px' }}>
+          <IeltsMasteryCourse />
           <IeltsWritingCourse />
           <JavaProgrammingCourse />
           <CProgrammingCourse />
@@ -286,7 +292,7 @@ export function HomePage() {
       {state.isLoggedIn && (
         <div className="lx-return">
           <span>Welcome back. Your next step is waiting.</span>
-          <Link to="/learn/ielts-writing">Continue learning <ArrowRight size={15} /></Link>
+          <Link to="/learn/ielts">Continue IELTS practice <ArrowRight size={15} /></Link>
         </div>
       )}
     </div>

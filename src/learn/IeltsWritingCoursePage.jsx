@@ -938,7 +938,7 @@ export function IeltsWritingCoursePage() {
                     <div>
                       <h4 style={{ fontSize: '17px', margin: '0 0 3px', fontWeight: 800, color: '#ffffff' }}>
                         {quizScore.percentage >= 90
-                          ? '🌟 Outstanding! Band 7.5+ Grammatical Control!'
+                          ? '🌟 Outstanding accuracy on this grammar practice!'
                           : quizScore.percentage >= 70
                             ? '👏 Well Done! Solid Foundation!'
                             : '💡 Good Effort! Review the explanations below.'}

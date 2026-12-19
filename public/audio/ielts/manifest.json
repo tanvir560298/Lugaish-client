@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "provenance": "Original Lugaish scripts, locally generated synthetic speech using macOS say. Not official IELTS recordings.",
+  "encoding": "MP3 mono, 22050 Hz, 48 kbps",
+  "files": [
+    {
+      "lessonId": "listening-01",
+      "file": "listening-01.mp3",
+      "transcriptSha256": "cb3da9a9a3b2681fd833d601251d27ced0bb9acdd0b17350f6a6e97a6e6ce0fd",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 133.598776,
+      "bytes": 802356
+    },
+    {
+      "lessonId": "listening-02",
+      "file": "listening-02.mp3",
+      "transcriptSha256": "8005722cfebbf54a27c0f1a274346f4e479b0eff53cb712c4f2adc758aad1348",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 133.975646,
+      "bytes": 804550
+    },
+    {
+      "lessonId": "listening-03",
+      "file": "listening-03.mp3",
+      "transcriptSha256": "928aaa7d1f23d517d7524493fa0a0691ebcec66d85ed52f6fc019a47893f5254",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 139.961995,
+      "bytes": 840443
+    },
+    {
+      "lessonId": "listening-04",
+      "file": "listening-04.mp3",
+      "transcriptSha256": "dbfb313dad9920cb0b5e51831586db5d045066a1867f6dfae16ed918b53f0322",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 119.658231,
+      "bytes": 718660
+    },
+    {
+      "lessonId": "listening-05",
+      "file": "listening-05.mp3",
+      "transcriptSha256": "60ae9e6419cf4497da71e6a5d852276c7063a5db592d8c3c28cb174af87622db",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 157.552698,
+      "bytes": 946082
+    },
+    {
+      "lessonId": "listening-06",
+      "file": "listening-06.mp3",
+      "transcriptSha256": "bc7cea86b399c16b5290bbfb0fab28983365eee6b1c216ca3f3b8b4ebe5d3bad",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 127.154512,
+      "bytes": 763643
+    },
+    {
+      "lessonId": "listening-07",
+      "file": "listening-07.mp3",
+      "transcriptSha256": "354a759c714107c333e7601ec77fe567e37f56945743d4fb36ca02d3cef12c52",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 145.216825,
+      "bytes": 872103
+    },
+    {
+      "lessonId": "listening-08",
+      "file": "listening-08.mp3",
+      "transcriptSha256": "d359bda95c62068e150a235def86423a63ae6ee5a3caf3c5eeaab40f0e2096bc",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 141.037914,
+      "bytes": 847026
+    },
+    {
+      "lessonId": "listening-09",
+      "file": "listening-09.mp3",
+      "transcriptSha256": "6ca27743a63e66c12af413756038621aa475fec7e638ddd32bd8b4e4793e7136",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 133.320317,
+      "bytes": 800632
+    },
+    {
+      "lessonId": "listening-10",
+      "file": "listening-10.mp3",
+      "transcriptSha256": "b0d3ba2b8020401a571a9a27d9038523bfa4b5fdfd8615a69e5503fd2bac075d",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 153.994649,
+      "bytes": 924766
+    },
+    {
+      "lessonId": "listening-11",
+      "file": "listening-11.mp3",
+      "transcriptSha256": "8d43ec58b4f692b305c4c843dc49c537be38f33a1cafb9324ffb51ae98130276",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 136.408571,
+      "bytes": 819127
+    },
+    {
+      "lessonId": "listening-12",
+      "file": "listening-12.mp3",
+      "transcriptSha256": "9d4ac5dc45a23a0030bc19308d5bfdb8cbf8c622d72ee33aae6460ccd10a36e9",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 133.886168,
+      "bytes": 804080
+    },
+    {
+      "lessonId": "listening-13",
+      "file": "listening-13.mp3",
+      "transcriptSha256": "0e0020d4d70254000f031a2eb541aff543d18ad43f5a56eaf054574771f44a2c",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 140.78771,
+      "bytes": 845458
+    },
+    {
+      "lessonId": "listening-14",
+      "file": "listening-14.mp3",
+      "transcriptSha256": "b93bb6accb0f39c440643cf0e6cf6f5758367be27568404c4c16dcb8ae621f6e",
+      "voice": "Samantha",
+      "wordsPerMinute": 155,
+      "durationSeconds": 127.99805,
+      "bytes": 768658
+    },
+    {
+      "lessonId": "listening-15",
+      "file": "listening-15.mp3",
+      "transcriptSha256": "338c96d334c5b65215c92a92ef5f2c0dea598381abd17041c9a96c384bcb4bb2",
+      "voice": "Daniel",
+      "wordsPerMinute": 155,
+      "durationSeconds": 166.220045,
+      "bytes": 998118
+    }
+  ]
+}

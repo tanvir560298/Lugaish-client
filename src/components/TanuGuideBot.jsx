@@ -15,6 +15,17 @@ import './tanu-guide-bot.css';
 
 const ONLINE_COURSES = [
   {
+    id: 'ielts-studio',
+    path: '/learn/ielts',
+    title: 'IELTS Studio · All Four Skills',
+    subtitle: '60 classes · Speaking, Listening, Reading & Writing',
+    badge: 'New · Free',
+    badgeColor: '#9bd6bb',
+    icon: BookOpen,
+    iconBg: 'rgba(155, 214, 187, 0.15)',
+    iconColor: '#9bd6bb'
+  },
+  {
     id: 'ielts-writing',
     path: '/learn/ielts-writing',
     title: 'IELTS Writing Foundation',

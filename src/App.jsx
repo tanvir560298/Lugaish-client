@@ -45,6 +45,7 @@ const JavaCoursePage = lazy(() => import('./learn/JavaCoursePage.jsx').then(m=>(
 const JavaPracticeListingPage = lazy(() => import('./practice/java/JavaPracticeListingPage.jsx').then(m => ({ default: m.JavaPracticeListingPage })));
 const JavaProblemSolverPage = lazy(() => import('./practice/java/JavaProblemSolverPage.jsx').then(m => ({ default: m.JavaProblemSolverPage })));
 const IeltsWritingCoursePage = lazy(() => import('./learn/IeltsWritingCoursePage.jsx').then(m => ({default: m.IeltsWritingCoursePage})));
+const IeltsCoursePage = lazy(() => import('./ielts/IeltsCoursePage.jsx').then(m => ({ default: m.IeltsCoursePage })));
 const LearnPage = lazy(() => import('./learn/LearnPages.jsx').then(m => ({default:m.LearnPage})));
 const NovyraWorkspace = lazy(() => import('./novyra/NovyraWorkspace.jsx').then(module => ({ default: module.NovyraWorkspace })));
 import { NovyraProvider } from './novyra/NovyraContext.jsx';
@@ -225,6 +226,9 @@ export default function App() {
               <Route path='/practice/c-nested-loops' element={<Navigate to="/learn/c-programming/02" replace />} />
               <Route path='/practice/java-nested-loops' element={<Navigate to="/learn/java-programming/05" replace />} />
               <Route path='/learn/c-programming/04' element={<Navigate to="/learn/c-programming/02" replace />} />
+              <Route path='/learn/ielts' element={<IeltsCoursePage />} />
+              <Route path='/learn/ielts/:module/:classNumber' element={<IeltsCoursePage />} />
+              <Route path='/learn/ielts/*' element={<IeltsCoursePage />} />
               <Route path='/learn/ielts-writing' element={<IeltsWritingCoursePage />} />
               <Route path='/learn/ielts-writing/:day' element={<IeltsWritingCoursePage />} />
               <Route path='/tanu' element={TANU_AI_AVAILABLE ? <ProtectedRoute><NovyraWorkspace /></ProtectedRoute> : <TanuComingSoonPage />} />
