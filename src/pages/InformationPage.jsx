@@ -20,6 +20,10 @@ const sections = {
         "Local recordings stay in page memory and are deleted when you retry, leave or hide the page. Browser speech recognition, when enabled in a supplied activity, may use an external browser service. No real conversational AI provider is currently configured.",
       ],
       [
+        "Website visitor count",
+        "A random browser ID in local storage measures unique browsers seen during the last24hours. No page paths, IP addresses or account details are stored in this visitor record. Records expire after48hours; only developers can read the aggregate. Browser Do Not Track and Global Privacy Control opt-outs are respected.",
+      ],
+      [
         "Operational checks",
         "If enabled by the operator, diagnostic reporting sends only a fixed failure category. It does not send notes, chat, recordings, tokens or stack traces. Hosting and Google services may maintain their own operational logs.",
       ],

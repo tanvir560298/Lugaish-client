@@ -56,6 +56,8 @@ import {
   markCertificateViewed,
 } from "../utils/certificateStorage.js";
 
+import { SiteVisitorsCard } from "../components/SiteVisitors.jsx";
+
 const XP_PER_LEVEL = 500;
 const CONSISTENCY_DAY_COUNT = 14;
 const EMAIL_MANAGER_EMAIL = "tahmadium@gmail.com";
@@ -1344,6 +1346,7 @@ export function DashboardPage() {
 
   return (
     <section className="space-y-10">
+      {!isStudentPreview(state) && role === ROLES.webDeveloper && <SiteVisitorsCard />}
       {!courseLessons.length && (
         <div className="campus-card" role="status">
           <h2>No published course data is available.</h2>

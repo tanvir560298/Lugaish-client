@@ -1,7 +1,7 @@
 import test, { after } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdir, unlink, writeFile } from 'node:fs/promises';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { JSDOM } from 'jsdom';
 import React, { act } from 'react';
@@ -17,9 +17,9 @@ dom.window.HTMLMediaElement.prototype.pause = function () {};
 const { createRoot } = await import('react-dom/client');
 await mkdir(new URL('../tmp/', import.meta.url), { recursive: true });
 const bundlePath = new URL(`../tmp/arabic-ui-test-${process.pid}.mjs`, import.meta.url);
-const bundle = await build({ entryPoints: [new URL('../src/arabic/ArabicCoursePage.jsx', import.meta.url).pathname], bundle: true, write: false, format: 'esm', platform: 'node', packages: 'external', jsx: 'automatic', loader: { '.css': 'empty' } });
+const bundle = await build({ entryPoints: [fileURLToPath(new URL('../src/arabic/ArabicCoursePage.jsx', import.meta.url))], bundle: true, write: false, format: 'esm', platform: 'node', packages: 'external', jsx: 'automatic', loader: { '.css': 'empty' } });
 await writeFile(bundlePath, bundle.outputFiles[0].text);
-const { ArabicCoursePage } = await import(pathToFileURL(bundlePath.pathname).href);
+const { ArabicCoursePage } = await import(bundlePath.href);
 after(async () => { await unlink(bundlePath); dom.window.close(); });
 
 async function mount(path = '/learn/arabic', clear = true) {

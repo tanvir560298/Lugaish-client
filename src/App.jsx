@@ -1,6 +1,7 @@
 import {TanuSessionProvider,TanuCoach} from './tanu/GuidedSession.jsx';
 import { TanuComingSoonPage } from './tanu/TanuComingSoon.jsx';
 import { TANU_AI_AVAILABLE } from './tanu/availability.js';
+import { VisitorTracker } from './components/SiteVisitors.jsx';
 import {InformationPage} from './pages/InformationPage.jsx';
 
 import { CatalogGuard } from './courses/Catalog.jsx';
@@ -191,6 +192,7 @@ export default function App() {
       <NovyraProvider>
       <TanuSessionProvider>
         <SEO />
+        <VisitorTracker />
         <ScrollToTop />
         <Layout>
           <Suspense fallback={<PageFallback />}>
