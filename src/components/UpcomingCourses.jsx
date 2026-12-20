@@ -8,7 +8,7 @@ export function UpcomingCourses({ category = 'all' }) {
   const courses = upcomingCourses.filter(course => category === 'all' || course.category === category);
   if (!courses.length) return null;
   return <section className="upcoming-section" id="upcoming-courses" aria-labelledby="upcoming-title">
-    <div className="upcoming-heading"><div><p className="lx-eyebrow">THE NEXT CHAPTERS</p><h2 id="upcoming-title">Upcoming courses</h2><p>More ways to grow. Four new courses on the horizon.</p></div><span className="upcoming-badge">COMING SOON</span></div>
+    <div className="upcoming-heading"><div><p className="lx-eyebrow">THE NEXT CHAPTERS</p><h2 id="upcoming-title">Upcoming courses</h2><p>More ways to grow. New courses on the horizon.</p></div><span className="upcoming-badge">COMING SOON</span></div>
     <div className="upcoming-grid">{courses.map(course => { const Icon = course.id === 'english-masterclass' ? MessageCircle : icons[course.category]; return <article className={`upcoming-card upcoming-${course.color}`} key={course.id}>
       <div className="upcoming-art" aria-hidden="true"><Icon size={24}/><span dir={course.id === 'arabic-learning' ? 'rtl' : undefined}>{course.symbol}</span><small>LUGAISH / NEXT CHAPTER</small></div>
       <div className="upcoming-body"><span className="lx-pill">COMING SOON</span><h3>{course.title}</h3><p>{course.description}</p><div className="upcoming-tags">{course.tags.map(tag => <span key={tag}>{tag}</span>)}</div><Link to={`/upcoming/${course.id}`}>Preview course <ArrowRight size={17}/></Link></div>

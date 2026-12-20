@@ -21,6 +21,7 @@ import { CProgrammingCourse } from '../components/CProgrammingCourse.jsx';
 import { JavaProgrammingCourse } from '../components/JavaProgrammingCourse.jsx';
 import { IeltsWritingCourse } from '../components/IeltsWritingCourse.jsx';
 import { IeltsMasteryCourse } from '../ielts/IeltsMasteryCourse.jsx';
+import { ArabicCourseCard } from '../arabic/ArabicCourseCard.jsx';
 import { CampusPreview } from '../components/CampusPreview.jsx';
 import { useAppContext } from '../state/AppContext.jsx';
 import '../learn/learn.css';
@@ -29,11 +30,15 @@ import './home.css';
 const FAQS = [
   {
     q: 'Are Lugaish foundation courses completely free?',
-    a: 'Yes. IELTS Studio, IELTS Writing Foundation, C Programming, Java, and Web Development are accessible without a subscription or credit card.'
+    a: 'Yes. The Arabic year course, IELTS Studio, IELTS Writing Foundation, C Programming, Java, and Web Development are accessible without a subscription or credit card.'
   },
   {
     q: 'Do I need prior coding knowledge or advanced English skills?',
     a: 'Programming tracks start with the fundamentals. IELTS Studio uses English IELTS practice tasks; if you need help building sentences first, begin with Writing Foundation, which includes Bangla explanations and step-by-step grammar practice.'
+  },
+  {
+    q: 'How does the one-year Arabic course work?',
+    a: 'Follow 52 weeks with three classes per week: learn and write, listen and speak, then read and answer questions. Bangla guidance supports Standard Arabic practice from the script through academic reading. The course includes original dialogues, readings, exercises, a question-command decoder and spaced vocabulary review. It is independent preparation informed by Madinah-book themes, rather than an official university qualification.'
   },
   {
     q: 'What is included in IELTS Studio?',
@@ -90,6 +95,7 @@ export function HomePage() {
           </div>
 
           <div className="home-subjects-strip" aria-label="Available course tracks">
+            <Link to="/learn/arabic" className="home-subject-badge">Arabic · One Year</Link>
             <Link to="/learn/ielts" className="home-subject-badge">IELTS · All Four Skills</Link>
             <Link to="/learn/c-programming" className="home-subject-badge">C Programming</Link>
             <Link to="/learn/java-programming" className="home-subject-badge">Java</Link>
@@ -167,10 +173,11 @@ export function HomePage() {
           <span className="mini-bot-icon" style={{ fontSize: '20px' }}>🤖</span>
           <div>
             <strong>Tanu: Which course would you like to explore?</strong>
-            <p>Explore IELTS practice, Writing Foundation, Java, C, or Web Development.</p>
+            <p>Explore Arabic, IELTS practice, Writing Foundation, Java, C, or Web Development.</p>
           </div>
         </div>
         <div data-tour="course-cards" style={{ display: 'flex', flexDirection: 'column', gap: '24px', marginTop: '16px' }}>
+          <ArabicCourseCard />
           <IeltsMasteryCourse />
           <IeltsWritingCourse />
           <JavaProgrammingCourse />

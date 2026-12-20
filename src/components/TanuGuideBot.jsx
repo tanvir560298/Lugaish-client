@@ -15,6 +15,12 @@ import './tanu-guide-bot.css';
 
 const ONLINE_COURSES = [
   {
+    id:'arabic-year', path:'/learn/arabic', title:'Arabic · A Complete Year',
+    subtitle:'52 weeks · 156 classes · Bangla-guided Standard Arabic',
+    badge:'New · Free', badgeColor:'#9bd6bb', icon:BookOpen,
+    iconBg:'rgba(155,214,187,.15)', iconColor:'#9bd6bb'
+  },
+  {
     id: 'ielts-studio',
     path: '/learn/ielts',
     title: 'IELTS Studio · All Four Skills',

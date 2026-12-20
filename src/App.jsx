@@ -46,6 +46,7 @@ const JavaPracticeListingPage = lazy(() => import('./practice/java/JavaPracticeL
 const JavaProblemSolverPage = lazy(() => import('./practice/java/JavaProblemSolverPage.jsx').then(m => ({ default: m.JavaProblemSolverPage })));
 const IeltsWritingCoursePage = lazy(() => import('./learn/IeltsWritingCoursePage.jsx').then(m => ({default: m.IeltsWritingCoursePage})));
 const IeltsCoursePage = lazy(() => import('./ielts/IeltsCoursePage.jsx').then(m => ({ default: m.IeltsCoursePage })));
+const ArabicCoursePage = lazy(() => import('./arabic/ArabicCoursePage.jsx').then(m => ({ default: m.ArabicCoursePage })));
 const LearnPage = lazy(() => import('./learn/LearnPages.jsx').then(m => ({default:m.LearnPage})));
 const NovyraWorkspace = lazy(() => import('./novyra/NovyraWorkspace.jsx').then(module => ({ default: module.NovyraWorkspace })));
 import { NovyraProvider } from './novyra/NovyraContext.jsx';
@@ -203,7 +204,13 @@ export default function App() {
               <Route path='/auth' element={<Navigate to="/login" replace />} />
               <Route path='/manage-courses' element={<ProtectedRoute><ManageCourses /></ProtectedRoute>} />
               <Route path='/learn' element={<LearnPage />} />
+              <Route path='/upcoming/arabic-learning' element={<Navigate to="/learn/arabic" replace />} />
               <Route path='/upcoming/:courseId' element={<UpcomingCoursePage />} />
+              <Route path='/learn/arabic' element={<ArabicCoursePage />} />
+              <Route path='/learn/arabic/:week/:slot' element={<ArabicCoursePage />} />
+              <Route path='/learn/arabic/*' element={<ArabicCoursePage />} />
+              <Route path='/learn/madinah-arabic' element={<Navigate to="/learn/arabic" replace />} />
+              <Route path='/learn/arabic-learning' element={<Navigate to="/learn/arabic" replace />} />
               <Route path='/learn/web-development/html/module-1/*' element={<HtmlModulePage />} />
               <Route path='/learn/web-development/html' element={<HtmlCoursePage />} />
               <Route path='/learn/web-development/html/:videoId' element={<HtmlCoursePage />} />

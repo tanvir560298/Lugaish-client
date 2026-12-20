@@ -4,6 +4,7 @@ import { CProgrammingCourse } from '../components/CProgrammingCourse.jsx';
 import { JavaProgrammingCourse } from '../components/JavaProgrammingCourse.jsx';
 import { IeltsWritingCourse } from '../components/IeltsWritingCourse.jsx';
 import { IeltsMasteryCourse } from '../ielts/IeltsMasteryCourse.jsx';
+import { ArabicCourseCard } from '../arabic/ArabicCourseCard.jsx';
 import './learn.css';
 
 export function LearnPage() {
@@ -13,15 +14,16 @@ export function LearnPage() {
         <p className="lx-eyebrow">A CLEAR PLACE TO START</p>
         <h1>Build a skill.<br/>Make it yours.</h1>
         <p className="lx-lead">
-          Prepare for IELTS across all four skills, or start with programming and web development. Follow structured lessons, practise what you learn, and build real confidence.
+          Learn Arabic with a complete year of guided practice, prepare for IELTS across all four skills, or start with programming and web development.
         </p>
       </header>
       <section className="catalog-ongoing" aria-labelledby="ongoing-title">
         <div className="course-section-heading">
           <h2 id="ongoing-title">Ongoing courses</h2>
-          <span>05 COURSES · OPEN NOW</span>
+          <span>06 COURSES · OPEN NOW</span>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+          <ArabicCourseCard />
           <IeltsMasteryCourse />
           <IeltsWritingCourse />
           <JavaProgrammingCourse />

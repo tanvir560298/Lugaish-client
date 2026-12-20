@@ -1,0 +1,800 @@
+{
+  "version": 1,
+  "voice": "macOS Majed (ar_001)",
+  "rate": 135,
+  "encoding": "mono MP3, 22050Hz, 48kbps",
+  "files": [
+    {
+      "id": "week-01-dialogue",
+      "sourceSha256": "ead33772166e69b625029e0b3802777c095ccac7f3fdfbcdd9539897a908a407",
+      "bytes": 38939,
+      "seconds": 6.38712
+    },
+    {
+      "id": "week-01-reading",
+      "sourceSha256": "6791e901d995ba88bade4ba9673355ca4a1961e7d203769c5baf9ea54fe46fb2",
+      "bytes": 65898,
+      "seconds": 10.86907
+    },
+    {
+      "id": "week-02-dialogue",
+      "sourceSha256": "a8ce056f5bce225d08eb102d91b2682092fba4571303fbbf616501ab0180ad3f",
+      "bytes": 40507,
+      "seconds": 6.660045
+    },
+    {
+      "id": "week-02-reading",
+      "sourceSha256": "9282be0de8119ae9a37e19c15b06395c13924941126dd59526d00c43f2304206",
+      "bytes": 78593,
+      "seconds": 12.987438
+    },
+    {
+      "id": "week-03-dialogue",
+      "sourceSha256": "c75a4b38d9fc7640128d30c7834780f3fd62ff4920344ecd3cc20cd6271f587e",
+      "bytes": 54299,
+      "seconds": 8.952018
+    },
+    {
+      "id": "week-03-reading",
+      "sourceSha256": "1eec62dedd71a5554de4197f32fbd525fa8458313b01c64ceafe4872b2c738b0",
+      "bytes": 87214,
+      "seconds": 14.440862
+    },
+    {
+      "id": "week-04-dialogue",
+      "sourceSha256": "18935df28b70afe6546aa3e8636fa1f5b0d228633f28caddd75a13e397b1f210",
+      "bytes": 90191,
+      "seconds": 14.925215
+    },
+    {
+      "id": "week-04-reading",
+      "sourceSha256": "2f61002af3b0752e23632449490b07e9a2ada1ab8b61938a02e3419dfa106eeb",
+      "bytes": 110880,
+      "seconds": 18.368617
+    },
+    {
+      "id": "week-05-dialogue",
+      "sourceSha256": "a0e21b4f5ef112442d2d71ce0f21f071f9cb9929c11991e7c56c90ae39178f1a",
+      "bytes": 54456,
+      "seconds": 8.962132
+    },
+    {
+      "id": "week-05-reading",
+      "sourceSha256": "e89697abbc587cd59d42e0b0db452ca177953c64703225b5cd4649166437edec",
+      "bytes": 134391,
+      "seconds": 22.290612
+    },
+    {
+      "id": "week-06-dialogue",
+      "sourceSha256": "42dd6ce80e64574244c392a7d7b048ed65a9fc678cdd8788c5d10847aa1451b9",
+      "bytes": 80160,
+      "seconds": 13.268254
+    },
+    {
+      "id": "week-06-reading",
+      "sourceSha256": "470f35157e9fb47e33a85b42daf6b3ef09ecad0b1013afd148ffc264d0d849f2",
+      "bytes": 147556,
+      "seconds": 24.496508
+    },
+    {
+      "id": "week-07-dialogue",
+      "sourceSha256": "261304b9843d4b67b402e570ec38154b425d2692064e0aa97031c28ef43ba4d5",
+      "bytes": 60569,
+      "seconds": 9.991746
+    },
+    {
+      "id": "week-07-reading",
+      "sourceSha256": "16772932d79626b05d61c16b11e22258339801fbae9b5c180c5df53380ec3d70",
+      "bytes": 185016,
+      "seconds": 30.742676
+    },
+    {
+      "id": "week-08-dialogue",
+      "sourceSha256": "2153d2667fc8e2e91bef2ecf007cbd7179591559e806f32aab78586f0bf9c21c",
+      "bytes": 80474,
+      "seconds": 13.3161
+    },
+    {
+      "id": "week-08-reading",
+      "sourceSha256": "7d3bf5ac002ac82e4e7cf3374d00ebc145cb3510e019d6fb34bd89176be3e5e0",
+      "bytes": 193636,
+      "seconds": 32.182313
+    },
+    {
+      "id": "week-09-dialogue",
+      "sourceSha256": "b32c9fa5e0fae0ed2478dbeefefb030a7518e16066c2a9c590ca74bb0419f5e5",
+      "bytes": 84079,
+      "seconds": 13.919819
+    },
+    {
+      "id": "week-09-reading",
+      "sourceSha256": "3d12739a87e0efb5e3bc680568534c9f85cab79bd49e2196ef49ae25116b193b",
+      "bytes": 205862,
+      "seconds": 34.214059
+    },
+    {
+      "id": "week-10-dialogue",
+      "sourceSha256": "a05a47d5f9d2cd460fe0706310a3acfad2087bf1abfe95a97d393e693d093bed",
+      "bytes": 73107,
+      "seconds": 12.073832
+    },
+    {
+      "id": "week-10-reading",
+      "sourceSha256": "a88bd836df08e02a60145345e652370340ec24caa0e160343eaae24002b31e1f",
+      "bytes": 187994,
+      "seconds": 31.218685
+    },
+    {
+      "id": "week-11-dialogue",
+      "sourceSha256": "8b12b3c9c2d9b5288f3d003f04fd6b61dfd0b23987eff59562955cd09ed68fd4",
+      "bytes": 56337,
+      "seconds": 9.294422
+    },
+    {
+      "id": "week-11-reading",
+      "sourceSha256": "76e20227592e4d302dc9457377df4f4eecd1b6e18e4bb0d6b4914ec73b232f0f",
+      "bytes": 209310,
+      "seconds": 34.782948
+    },
+    {
+      "id": "week-12-dialogue",
+      "sourceSha256": "fb3ca29a90e58de0dceba4dfc0530d37139d31e927de506ab3a5c74153f1665c",
+      "bytes": 106178,
+      "seconds": 17.5839
+    },
+    {
+      "id": "week-12-reading",
+      "sourceSha256": "1aaa918873f56050fe9e53ef9b09a67375b7338657d7bc0b1e55c198a7ec29bf",
+      "bytes": 211974,
+      "seconds": 35.236054
+    },
+    {
+      "id": "week-13-dialogue",
+      "sourceSha256": "493b58373a0a396f6a7bd22f549741a9411217bbfe4d75b8111f20510e912aa1",
+      "bytes": 113388,
+      "seconds": 18.802948
+    },
+    {
+      "id": "week-13-reading",
+      "sourceSha256": "167c42d00e119d7aee0b09dc7e207b956f3cb933eb82fed1a56b8aaef0119112",
+      "bytes": 232507,
+      "seconds": 38.661088
+    },
+    {
+      "id": "week-14-dialogue",
+      "sourceSha256": "6bef4aaba1a4a7af3368af6211ba70de775f4295ff73c5ba3816a7e1decf129d",
+      "bytes": 140190,
+      "seconds": 23.272562
+    },
+    {
+      "id": "week-14-reading",
+      "sourceSha256": "d6d0811a3865406fe05d24af3c25a6f19429f1ce74f2edb43005199c9cfcc32f",
+      "bytes": 400996,
+      "seconds": 66.741905
+    },
+    {
+      "id": "week-15-dialogue",
+      "sourceSha256": "493872575394af5bfe6bacb38873d48093f7d33806d75619c5d66fa0864998a6",
+      "bytes": 135174,
+      "seconds": 22.418322
+    },
+    {
+      "id": "week-15-reading",
+      "sourceSha256": "e6acb2c85b4c59ab2b80daa3cc3f4dbf4f17e8b5f5aa971ba98dca67c0101fda",
+      "bytes": 360245,
+      "seconds": 59.935329
+    },
+    {
+      "id": "week-16-dialogue",
+      "sourceSha256": "30c80a0673d34ff3117f9e5eff75a419f7fb654cc3ce243d03b6c443ed049d01",
+      "bytes": 130786,
+      "seconds": 21.698821
+    },
+    {
+      "id": "week-16-reading",
+      "sourceSha256": "c587f1800ba3a6594921039d331c077678fbf151204c0486049dc423e463b1cf",
+      "bytes": 392846,
+      "seconds": 65.360499
+    },
+    {
+      "id": "week-17-dialogue",
+      "sourceSha256": "7631cab554522134f4ddfae04cc1affecc34d1d2db5e2e2bd13db2e03c41a52c",
+      "bytes": 133137,
+      "seconds": 22.076735
+    },
+    {
+      "id": "week-17-reading",
+      "sourceSha256": "36545b8f163423fed28175f50bf965df1edee8bab5049c061c98a241479290da",
+      "bytes": 380934,
+      "seconds": 63.390748
+    },
+    {
+      "id": "week-18-dialogue",
+      "sourceSha256": "9e53adf4ec638d89cda19f9edc23b57e7d6c3dcd0efe5c392f046bae5786f808",
+      "bytes": 126084,
+      "seconds": 20.916054
+    },
+    {
+      "id": "week-18-reading",
+      "sourceSha256": "ea9eb0fae381cb93cfa54e6c98bba426e9acb85b9d2d461dba7cb226a85ae647",
+      "bytes": 378583,
+      "seconds": 63.000363
+    },
+    {
+      "id": "week-19-dialogue",
+      "sourceSha256": "6ee6863ce889f768bb92fcc6dcf38e0f4a1a4695d96cf49816537ab3de33195e",
+      "bytes": 131726,
+      "seconds": 21.856644
+    },
+    {
+      "id": "week-19-reading",
+      "sourceSha256": "43fc8e3c94b8f9f0ff9d24dfca1f8c7a38066585894c184d81959033e080629d",
+      "bytes": 512591,
+      "seconds": 85.337959
+    },
+    {
+      "id": "week-20-dialogue",
+      "sourceSha256": "d49383418980e63c4b16b66cb7b5f8b1204d2d573c8708cd334433e3c56f0658",
+      "bytes": 137839,
+      "seconds": 22.880227
+    },
+    {
+      "id": "week-20-reading",
+      "sourceSha256": "77be37b2302980d477e313ecf411e46dc08e27b935a98feb4420fdf5a53f5c5b",
+      "bytes": 456167,
+      "seconds": 75.936281
+    },
+    {
+      "id": "week-21-dialogue",
+      "sourceSha256": "cd9c7a8cb3ed1654569d7120e541608034cfcd6235a79379827221f968c47bfd",
+      "bytes": 167148,
+      "seconds": 27.768027
+    },
+    {
+      "id": "week-21-reading",
+      "sourceSha256": "00037040fde7e993e9a27eaddc2af5073c04e8a7ede5dc6c8d15dcf1d0cd9117",
+      "bytes": 467295,
+      "seconds": 77.776644
+    },
+    {
+      "id": "week-22-dialogue",
+      "sourceSha256": "9a8fe49437774e48e04a43e8db3876acfc34fadcdc74e0b0599f47002dd8dd68",
+      "bytes": 159468,
+      "seconds": 26.46771
+    },
+    {
+      "id": "week-22-reading",
+      "sourceSha256": "cd460fb6bc4eefe169f02f63a00e6314f737e4f0131f064723aa3dc4c640edbb",
+      "bytes": 486730,
+      "seconds": 81.021406
+    },
+    {
+      "id": "week-23-dialogue",
+      "sourceSha256": "a43ad89797f8bd0900ec700974076b33f0ddd367e093e2b31f5a667bc7d5c312",
+      "bytes": 133920,
+      "seconds": 22.228889
+    },
+    {
+      "id": "week-23-reading",
+      "sourceSha256": "9a05f9297bb6fd0ea3679571e1209208315fb9492dac00248951d615fb24e545",
+      "bytes": 470900,
+      "seconds": 78.371701
+    },
+    {
+      "id": "week-24-dialogue",
+      "sourceSha256": "eb5347ff4c5769cbd0c358a5e385b7d049f69aac024fc0f6f0c303d6d7ec9e1d",
+      "bytes": 146146,
+      "seconds": 24.24907
+    },
+    {
+      "id": "week-24-reading",
+      "sourceSha256": "55769ea290b4dfaac22678cddaef4ebbe07ded0800d3e27f6c409634f58743f3",
+      "bytes": 485790,
+      "seconds": 80.85941
+    },
+    {
+      "id": "week-25-dialogue",
+      "sourceSha256": "70fe6c7d1b61c546512235a7f8517a9dd5ec13bd9674a100423ed61e0d5bab12",
+      "bytes": 159155,
+      "seconds": 26.435782
+    },
+    {
+      "id": "week-25-reading",
+      "sourceSha256": "381a809e6d89633e41fb4b8c340e6889cc7fb4b9fd71b43e02af9faff688b63d",
+      "bytes": 476229,
+      "seconds": 79.268662
+    },
+    {
+      "id": "week-26-dialogue",
+      "sourceSha256": "0e6540c02d5b2d94e7b43c16ad34f5cf47c74df0f466cc6ffd84eaa0ccf53c38",
+      "bytes": 170126,
+      "seconds": 28.241633
+    },
+    {
+      "id": "week-26-reading",
+      "sourceSha256": "ae805c18bb9aae68394500cd6e848a4fb20a9c5decc9d5538631c4652132133c",
+      "bytes": 474818,
+      "seconds": 79.024807
+    },
+    {
+      "id": "week-27-dialogue",
+      "sourceSha256": "d17d4dbed32d5b622655fe7ddcf293ba679fa33b657196c4d9744ddc67c1d8b8",
+      "bytes": 199122,
+      "seconds": 33.097007
+    },
+    {
+      "id": "week-27-reading",
+      "sourceSha256": "b7a0e2a618cc998d8aa997a594bdd277152f25d2b0ae633c3d2db727a827ac32",
+      "bytes": 648951,
+      "seconds": 108.050023
+    },
+    {
+      "id": "week-28-dialogue",
+      "sourceSha256": "100f891cca9e76020a053a32b3fc5b467ad7a374ee6c83ab1af5a8ca78427ff2",
+      "bytes": 168872,
+      "seconds": 28.051247
+    },
+    {
+      "id": "week-28-reading",
+      "sourceSha256": "45302a89a268d19238ff4e45f1ebf08667dbdc501aa38621a9c8bcb1e0f02814",
+      "bytes": 624657,
+      "seconds": 104.003583
+    },
+    {
+      "id": "week-29-dialogue",
+      "sourceSha256": "f6001a1cd83f3936f38175eaa172eb7ab479be9d4a4f7f69a24b62e8282a56fe",
+      "bytes": 200533,
+      "seconds": 33.317596
+    },
+    {
+      "id": "week-29-reading",
+      "sourceSha256": "eaf0d509dd32cf9b5e277f3f2ea23685ccd8ad603e4837ca0d88327e91f135f1",
+      "bytes": 690329,
+      "seconds": 114.957868
+    },
+    {
+      "id": "week-30-dialogue",
+      "sourceSha256": "53b17715594b63a2a812e5fa1a3f9a4b4dcbc9eba021b896318466ab7413e6a2",
+      "bytes": 190502,
+      "seconds": 31.643129
+    },
+    {
+      "id": "week-30-reading",
+      "sourceSha256": "d450a13cd25b3484237cab93f50598d4be99d3695823e6fbd52f4dc94d241b71",
+      "bytes": 636255,
+      "seconds": 105.945578
+    },
+    {
+      "id": "week-31-dialogue",
+      "sourceSha256": "7df9729fb24b01e4ef8ee574d9af85b2aad6395a7a157e70283124095cc76d9b",
+      "bytes": 188307,
+      "seconds": 31.272698
+    },
+    {
+      "id": "week-31-reading",
+      "sourceSha256": "415a4665f42eead57072f315552fa314f1a9bc2998961b16b245683b8a6a0193",
+      "bytes": 668072,
+      "seconds": 111.24839
+    },
+    {
+      "id": "week-32-dialogue",
+      "sourceSha256": "612c7d7e192c486f30e219b4ef1c75922f84a58be854cf980bc8c6cc256ffedd",
+      "bytes": 208056,
+      "seconds": 34.575918
+    },
+    {
+      "id": "week-32-reading",
+      "sourceSha256": "625417d74fb28416e4c1641c4f2754467ea99c5f88efc87ba5509ffd044f270c",
+      "bytes": 686880,
+      "seconds": 114.371655
+    },
+    {
+      "id": "week-33-dialogue",
+      "sourceSha256": "1a51f7d0a4947e09b57304cb3403f3e7f43b66da4a076abeb7fed1dadd4015ee",
+      "bytes": 219184,
+      "seconds": 36.432381
+    },
+    {
+      "id": "week-33-reading",
+      "sourceSha256": "5dc1367661334f5ad863fec84f213b34831425aaaa442147954db81c9a1a2d9c",
+      "bytes": 666505,
+      "seconds": 110.975828
+    },
+    {
+      "id": "week-34-dialogue",
+      "sourceSha256": "97936414e45c8f2696c65971be40e92ee27e4e285f4f4773882e7562c78fd8f2",
+      "bytes": 192226,
+      "seconds": 31.926803
+    },
+    {
+      "id": "week-34-reading",
+      "sourceSha256": "40e6cbd90b0fef3432445861a1f1999059e0c11d620651ddb9164c2c7f11c714",
+      "bytes": 655377,
+      "seconds": 109.133152
+    },
+    {
+      "id": "week-35-dialogue",
+      "sourceSha256": "24597b7fbd6bba737505dec4dcdd96188f3e646724c65b7836e641a22161db2a",
+      "bytes": 192382,
+      "seconds": 31.958141
+    },
+    {
+      "id": "week-35-reading",
+      "sourceSha256": "99e0a603265e9ceaa73e53450f2f7ea780ecf0a252481cd353dded1d5254ee7f",
+      "bytes": 685470,
+      "seconds": 114.133107
+    },
+    {
+      "id": "week-36-dialogue",
+      "sourceSha256": "4c4688c04409d3598718309558cd02c6995b520af0f9a5c7a4e390cf84dd5a80",
+      "bytes": 215736,
+      "seconds": 35.864263
+    },
+    {
+      "id": "week-36-reading",
+      "sourceSha256": "a53746b891478d2fc247ffe88f465034004470cf80c3fc5b3b382c653336d98b",
+      "bytes": 751769,
+      "seconds": 125.202585
+    },
+    {
+      "id": "week-37-dialogue",
+      "sourceSha256": "8ecda10d42b415bf0d8492ff9a7c0a6040091dffb13bad62f730971d8a3b9ba6",
+      "bytes": 192853,
+      "seconds": 32.032653
+    },
+    {
+      "id": "week-37-reading",
+      "sourceSha256": "07bcd93a3fcca780072c7ca2160645d291b45668c0a89fff9d88868e7661e869",
+      "bytes": 695814,
+      "seconds": 115.877188
+    },
+    {
+      "id": "week-38-dialogue",
+      "sourceSha256": "0bf5474bdf116110615811f68e626ad9ad80c2765c4e8aa01aeb9584ed79a1d7",
+      "bytes": 203040,
+      "seconds": 33.733832
+    },
+    {
+      "id": "week-38-reading",
+      "sourceSha256": "9dcedb31f8f017abe3f92ad98f63227496c047e16ee321a9ab3123fcacf3c44b",
+      "bytes": 727318,
+      "seconds": 121.109569
+    },
+    {
+      "id": "week-39-dialogue",
+      "sourceSha256": "7db5ba85233fac79b271db875a9fc8152a7a766255bc158aa9a69ca59b9fcb6d",
+      "bytes": 382031,
+      "seconds": 63.57102
+    },
+    {
+      "id": "week-39-reading",
+      "sourceSha256": "5075db37e474e4f66af8f27643f7a9fc8fe18c969cd5f3a0ff872a13f8a6df1a",
+      "bytes": 787661,
+      "seconds": 131.1639
+    },
+    {
+      "id": "week-40-dialogue",
+      "sourceSha256": "611a4e3d6347dd68a607a6a91b6d49e4cff751074f14ceda5ed352db23854931",
+      "bytes": 212915,
+      "seconds": 35.394694
+    },
+    {
+      "id": "week-40-reading",
+      "sourceSha256": "109b11a9a328490b3834ed8e931fded5b41f1ee0ba71aa9465465a301baccd47",
+      "bytes": 913832,
+      "seconds": 152.194921
+    },
+    {
+      "id": "week-41-dialogue",
+      "sourceSha256": "2b2030b326844562566d2ae6eaa7c77a7a416826f32faf29e4fe737390821878",
+      "bytes": 239560,
+      "seconds": 39.817143
+    },
+    {
+      "id": "week-41-reading",
+      "sourceSha256": "939bbf239115ee277488f6a0a9d9bcc1202773d98bc71d8da0d409f687ee21db",
+      "bytes": 971197,
+      "seconds": 161.754558
+    },
+    {
+      "id": "week-42-dialogue",
+      "sourceSha256": "1f4b285583259c6aa1f14ee9ac3ffc83b2055f0ffcbb90701232cc29310ab458",
+      "bytes": 213228,
+      "seconds": 35.447256
+    },
+    {
+      "id": "week-42-reading",
+      "sourceSha256": "92a1fb9a8e5c18a236ef10a00ac23b8782693bba0287125b4c9a6dd09bc318d5",
+      "bytes": 942045,
+      "seconds": 156.913197
+    },
+    {
+      "id": "week-43-dialogue",
+      "sourceSha256": "85dc5231e1e3e11085e95deb8e35f052c9a84d74a913bc5f2a8e32a535af61a9",
+      "bytes": 219498,
+      "seconds": 36.485079
+    },
+    {
+      "id": "week-43-reading",
+      "sourceSha256": "32d511c2f416c6c7116c222dc1ec50271d9616a7a396b771b8321c4563350ef9",
+      "bytes": 954583,
+      "seconds": 159.004535
+    },
+    {
+      "id": "week-44-dialogue",
+      "sourceSha256": "8ff800bd423ced9cdef60a27e60e432ac9f59548a12b1b6fe73dfbc667772db2",
+      "bytes": 198652,
+      "seconds": 33.001542
+    },
+    {
+      "id": "week-44-reading",
+      "sourceSha256": "13433cf736ead64ca72f51dc4dccf27cc1b054017ae836b3c58904c8c487e622",
+      "bytes": 926998,
+      "seconds": 154.385805
+    },
+    {
+      "id": "week-45-dialogue",
+      "sourceSha256": "90c1953cfd64a8bcff82abe0889ac8acd04d33caa04d031d327686dc1f6595fd",
+      "bytes": 239246,
+      "seconds": 39.760499
+    },
+    {
+      "id": "week-45-reading",
+      "sourceSha256": "03649342349c562599a473b0679ebfd9f04406c0ae5d7b9794141162e059aebd",
+      "bytes": 924490,
+      "seconds": 153.967846
+    },
+    {
+      "id": "week-46-dialogue",
+      "sourceSha256": "3c6f70a22f2e4971df6606751f3ae1ee998212f9c8e4b0fe91cbc0c79a4fad85",
+      "bytes": 265264,
+      "seconds": 44.112834
+    },
+    {
+      "id": "week-46-reading",
+      "sourceSha256": "20d50c4d29c1ebc73572ebb0602429048e622c434d894ff2e71ad8fc13211742",
+      "bytes": 940791,
+      "seconds": 156.700499
+    },
+    {
+      "id": "week-47-dialogue",
+      "sourceSha256": "9c455d0b277c6a5bd51565587a150947bfd13db0944f423ec81201e8c4be5d06",
+      "bytes": 232193,
+      "seconds": 38.58585
+    },
+    {
+      "id": "week-47-reading",
+      "sourceSha256": "bd1a9c6f6cdd85daf5ddc2f346102e33735f33e0b45b1070fe854fe57a933f5c",
+      "bytes": 995961,
+      "seconds": 165.90254
+    },
+    {
+      "id": "week-48-dialogue",
+      "sourceSha256": "d35ed5e7e8c1ba4a98f32edc72e8bfd6d3b5a6b2e21df2d611709d4ecf367031",
+      "bytes": 262129,
+      "seconds": 43.57932
+    },
+    {
+      "id": "week-48-reading",
+      "sourceSha256": "2cd736ab3edb253854da1ab772ce75c334b662a0db411037f99c7cff5b59696d",
+      "bytes": 975742,
+      "seconds": 162.522449
+    },
+    {
+      "id": "week-49-dialogue",
+      "sourceSha256": "d5641e93216079792681c8a6aca47db6f2f35643852115802bdcc57131a47be6",
+      "bytes": 232036,
+      "seconds": 38.569751
+    },
+    {
+      "id": "week-49-reading",
+      "sourceSha256": "a415ac42ade5d0b17c34e506ca28b3b2fb16aa46b38b316110f42881f77446c8",
+      "bytes": 1044079,
+      "seconds": 173.912426
+    },
+    {
+      "id": "week-50-dialogue",
+      "sourceSha256": "958108ba57aaf3c1578ef161bbc30099e7dc3ad6b00dc24d03b62959b867a55a",
+      "bytes": 220125,
+      "seconds": 36.590159
+    },
+    {
+      "id": "week-50-reading",
+      "sourceSha256": "55d763082f9021656a1b2024ac3fcc88c491f51fab3ea1cdab508b2f2bba938a",
+      "bytes": 979818,
+      "seconds": 163.208299
+    },
+    {
+      "id": "week-51-dialogue",
+      "sourceSha256": "eeacb80d6a45a232357c6f6ffcc24303797e7f4eb22220b2652d163ade31b587",
+      "bytes": 227805,
+      "seconds": 37.86449
+    },
+    {
+      "id": "week-51-reading",
+      "sourceSha256": "fbe506c73d499756fd88e736692efbb7dccb1b3d43566c570c55c6f434418a56",
+      "bytes": 992827,
+      "seconds": 165.365533
+    },
+    {
+      "id": "week-52-dialogue",
+      "sourceSha256": "e10f116d50bbdaa898c8242f8df6905e7abb9e3afbdf966ff9b6cbcd25592aa5",
+      "bytes": 256174,
+      "seconds": 42.603492
+    },
+    {
+      "id": "week-52-reading",
+      "sourceSha256": "f66df0461cddc46db6ac4052f820b5e8e1bc277257b8145399fc77f2dd54911e",
+      "bytes": 1000350,
+      "seconds": 166.611111
+    },
+    {
+      "id": "letter-01",
+      "sourceSha256": "0212f796cd4fe86f433a5731f0552c804bf61e9aa27555593cab4c83f0c9b7dc",
+      "bytes": 3674,
+      "seconds": 0.500227
+    },
+    {
+      "id": "letter-02",
+      "sourceSha256": "598375505f1f82df51ecc6b54e32bc3cc2572af74e864d8bdfc6959abe0326f2",
+      "bytes": 3987,
+      "seconds": 0.553288
+    },
+    {
+      "id": "letter-03",
+      "sourceSha256": "69afc767b1dbd8e87770390a1e4bfc0762e29d130a448b2d7e4685aa1dc5e32d",
+      "bytes": 3360,
+      "seconds": 0.459637
+    },
+    {
+      "id": "letter-04",
+      "sourceSha256": "a26e08ec49b373517cddc6cf27b976c1c891e7bd8ae3caa193106e34483bb299",
+      "bytes": 4144,
+      "seconds": 0.586122
+    },
+    {
+      "id": "letter-05",
+      "sourceSha256": "83548667084cb285a4f6f38356d61f41245dd5f21ffaaaec006ccf402b6c71eb",
+      "bytes": 4144,
+      "seconds": 0.58195
+    },
+    {
+      "id": "letter-06",
+      "sourceSha256": "0a7da92452aac5859168e292252b4a83eb3e965b207e5bdcdc07e1d0e3f9c94d",
+      "bytes": 4144,
+      "seconds": 0.59229
+    },
+    {
+      "id": "letter-07",
+      "sourceSha256": "52450e1c3a78e537a75e3f43d0d46c26e1d584434bc29aebcc8492f4acd08fb3",
+      "bytes": 4144,
+      "seconds": 0.579864
+    },
+    {
+      "id": "letter-08",
+      "sourceSha256": "de7c7e03a84e20f3a48ba8e49c55902f344f255431fa7e9a7439d7b5cd58a73e",
+      "bytes": 3987,
+      "seconds": 0.565034
+    },
+    {
+      "id": "letter-09",
+      "sourceSha256": "cf4202a8603a9a27315fa206965f8d90b98163246b80461e7bc7fe3fba1f1267",
+      "bytes": 4144,
+      "seconds": 0.58195
+    },
+    {
+      "id": "letter-10",
+      "sourceSha256": "5267c6cede7a465de351a781a5a4ba2a1103dd778e91d4ff4437bb0b68e6ec06",
+      "bytes": 3831,
+      "seconds": 0.52458
+    },
+    {
+      "id": "letter-11",
+      "sourceSha256": "ab52e04aa56b1e859e3ae7e587dfd7b3dc821f98c95fa258d676ebfbe213cf8a",
+      "bytes": 3831,
+      "seconds": 0.535828
+    },
+    {
+      "id": "letter-12",
+      "sourceSha256": "29d8c77d7d41c75e5c88a00ff366e19b814f38b02bcc5885e179ac6036f03420",
+      "bytes": 4301,
+      "seconds": 0.608345
+    },
+    {
+      "id": "letter-13",
+      "sourceSha256": "11371d6feda2095be56af5f93e0820d34361c7a2e075ea1d7cc1726bde7ab86f",
+      "bytes": 4301,
+      "seconds": 0.610612
+    },
+    {
+      "id": "letter-14",
+      "sourceSha256": "52a718dad21de22c614d85d0656f361533e81a2f79eeec395b1d4ceaad337231",
+      "bytes": 4144,
+      "seconds": 0.598776
+    },
+    {
+      "id": "letter-15",
+      "sourceSha256": "4fe3c69fcb839c3d46ab6eaa7f745e59397b727ba0fa0055e2d1efa41c4e4bb2",
+      "bytes": 3831,
+      "seconds": 0.542222
+    },
+    {
+      "id": "letter-16",
+      "sourceSha256": "8377fd3ae5bef73e0b14d2455a461464522ce265b0e182584cb20667a8b47c14",
+      "bytes": 3204,
+      "seconds": 0.436327
+    },
+    {
+      "id": "letter-17",
+      "sourceSha256": "2a9a6d640b86fe76b3724075add66be10ec12b52c9d1093031b3e90b70b47483",
+      "bytes": 4144,
+      "seconds": 0.582132
+    },
+    {
+      "id": "letter-18",
+      "sourceSha256": "9bbc309b5c2f62ae02e323d58c3e18b29696afeda20540e568e964fdd103539d",
+      "bytes": 3987,
+      "seconds": 0.570159
+    },
+    {
+      "id": "letter-19",
+      "sourceSha256": "450820f1788a63678a5097d05bac51da08cd91758e19949c87017992c431fb97",
+      "bytes": 4144,
+      "seconds": 0.582404
+    },
+    {
+      "id": "letter-20",
+      "sourceSha256": "d1a5533f35021503ab862bbcfe42079eaeaf74c879eb34569c64a573650b2011",
+      "bytes": 3987,
+      "seconds": 0.551565
+    },
+    {
+      "id": "letter-21",
+      "sourceSha256": "4a2278aa91edaf925d9324406dbe06c081b875bab2ce38fcec6036648377adb2",
+      "bytes": 3831,
+      "seconds": 0.526803
+    },
+    {
+      "id": "letter-22",
+      "sourceSha256": "22da0cc879e39500cb1a5296236e1cf94896ae9630e72b457daf334309ffa94e",
+      "bytes": 3517,
+      "seconds": 0.494603
+    },
+    {
+      "id": "letter-23",
+      "sourceSha256": "db29341c767e589cf12bebc8dc6397db10c434df3998be34b86a593a904d9293",
+      "bytes": 4771,
+      "seconds": 0.6922
+    },
+    {
+      "id": "letter-24",
+      "sourceSha256": "0bd5c25cc99f82ff9b9c96823882088ec44d0f306d63d8c94592d7ba2f83d4b2",
+      "bytes": 3987,
+      "seconds": 0.552154
+    },
+    {
+      "id": "letter-25",
+      "sourceSha256": "c5154e294f229c0092a4e815749b084923e0b961eb21cf2f84ac2b09eb4f1e61",
+      "bytes": 3987,
+      "seconds": 0.555918
+    },
+    {
+      "id": "letter-26",
+      "sourceSha256": "12bacfec20bf4a925afb6eea014ab505bec4a148b4bd49391b7da071f29c116a",
+      "bytes": 3674,
+      "seconds": 0.498594
+    },
+    {
+      "id": "letter-27",
+      "sourceSha256": "429a390cb83f58f4ba79e39215d4521e20ad774e9172185b19c6c0efe6f71ffa",
+      "bytes": 4144,
+      "seconds": 0.576825
+    },
+    {
+      "id": "letter-28",
+      "sourceSha256": "62f1ed4c6f4ae39ea4f8f92455eaec839c640a8959c813c04af0ea639aa82263",
+      "bytes": 4144,
+      "seconds": 0.592517
+    }
+  ]
+}

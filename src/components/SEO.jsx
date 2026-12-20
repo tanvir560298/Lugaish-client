@@ -127,6 +127,13 @@ function setStructuredData(data) {
 }
 
 function getSeoForPath(pathname) {
+  if (pathname === '/learn/arabic' || pathname.startsWith('/learn/arabic/')) {
+    return {
+      title:'Arabic Year · 156 Classes in Four Levels | Lugaish',
+      description:'বাংলা সহায়তায় মানক আরবি:৫২ সপ্তাহে ১৫৬ ক্লাস, বর্ণ থেকে কথোপকথন, পাঠ বোঝা ও আরবিতে প্রশ্নের উত্তর তৈরি। Madinah-inspired original lessons and practice.',
+      keywords:'learn Arabic, Arabic in Bangla, Madinah Arabic, আরবি শিক্ষা, আরবি কোর্স, Arabic reading and speaking, Lugaish',
+    };
+  }
   if (pathname === '/learn/ielts' || pathname.startsWith('/learn/ielts/')) {
     return {
       title: 'IELTS Studio · 60 Classes, Four Skills | Lugaish',
