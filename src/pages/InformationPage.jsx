@@ -21,7 +21,7 @@ const sections = {
       ],
       [
         "Website visitor count",
-        "A random browser ID in local storage measures unique browsers seen during the last24hours. No page paths, IP addresses or account details are stored in this visitor record. Records expire after48hours; only developers can read the aggregate. Browser Do Not Track and Global Privacy Control opt-outs are respected.",
+        "A random browser ID in local storage measures unique browsers seen since midnight in the developer’s selected browser time zone. No page paths, IP addresses or account details are stored in this visitor record. Records expire after48hours; only developers can read the aggregate. Browser Do Not Track and Global Privacy Control opt-outs are respected.",
       ],
       [
         "Operational checks",

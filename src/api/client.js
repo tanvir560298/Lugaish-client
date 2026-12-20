@@ -137,7 +137,7 @@ export function request(path, options = {}) {
 }
 
 export const api = {
-  getSiteVisitors() { return request('/site-visitors'); },
+  getSiteVisitors() { const zone=Intl.DateTimeFormat().resolvedOptions().timeZone; return request(`/site-visitors?${new URLSearchParams({zone})}`); },
   getLearningAnalytics(language, {range='7',zone='UTC',page=1}={}) { return request(`/analytics/${language}?${new URLSearchParams({range,zone,page})}`); },
   getLearning(language) { return request(`/learning/${language}`); },
   retryMistake(language, payload) { return request(`/learning/${language}/retry`, {method:'POST',body:JSON.stringify(payload)}); },
